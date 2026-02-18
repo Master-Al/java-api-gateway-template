@@ -1,0 +1,6 @@
+com/example/gateway/ApiKeyValidator.class
+com/example/gateway/GatewayError.class
+com/example/gateway/UnauthorizedException.class
+com/example/gateway/GatewayRoutes.class
+com/example/gateway/ServiceRegistry.class
+com/example/gateway/GatewayResponse.class

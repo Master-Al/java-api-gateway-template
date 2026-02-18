@@ -1,0 +1,6 @@
+/Users/alpandis/Documents/quarkus-api-getway-design-pattern/src/main/java/com/example/gateway/ApiKeyValidator.java
+/Users/alpandis/Documents/quarkus-api-getway-design-pattern/src/main/java/com/example/gateway/GatewayError.java
+/Users/alpandis/Documents/quarkus-api-getway-design-pattern/src/main/java/com/example/gateway/GatewayResponse.java
+/Users/alpandis/Documents/quarkus-api-getway-design-pattern/src/main/java/com/example/gateway/GatewayRoutes.java
+/Users/alpandis/Documents/quarkus-api-getway-design-pattern/src/main/java/com/example/gateway/ServiceRegistry.java
+/Users/alpandis/Documents/quarkus-api-getway-design-pattern/src/main/java/com/example/gateway/UnauthorizedException.java
